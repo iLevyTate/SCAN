@@ -462,7 +462,7 @@ toml = [
 
 [[package]]
 name = "crewai"
-version = "1.15.47"
+version = "1.15.48"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -498,14 +498,14 @@ dependencies = [
     { name = "tomli" },
     { name = "tomli-w" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/50/52/b3a47c184ab0ca022f71d2bc4f0fe74373a99ae45a231998d13b72d00422/crewai-1.15.47.tar.gz", hash = "sha256:edda7d80bb239e080b7d33eee234cf65fcf5c82455dc31e415288274efc9c153", size = 8626555, upload-time = "2026-11-30T13:43:42.976Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ea/c0/571c73b82b698890b234430a14c7a5d4e9761f9930061646fe98be4b385d/crewai-1.15.48.tar.gz", hash = "sha256:180ae49bff428ae572e1978a25639c2edc0386fd27346085c78f4b2092d00a7b", size = 8654860, upload-time = "2026-12-02T17:27:58.122Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/51/1d/d2c68ca7fd94f5a3036621b2fa81ed7496066f712cfe9f73f258d41bdbf3/crewai-1.15.47-py3-none-any.whl", hash = "sha256:e9bb55b29189f152f038b31701761e38c395d73ceebc381fe0ddef209733de34", size = 1576800, upload-time = "2026-11-30T13:43:40.495Z" },
+    { url = "https://files.pythonhosted.org/packages/44/22/569bd26d3a3464c8c777410f0bce64a409b570d130d9fb56351e5d26da59/crewai-1.15.48-py3-none-any.whl", hash = "sha256:a646bc555ad373f1b779f054d0b4b91b7964220410db34bc4e9ed58fea1c781a", size = 1589427, upload-time = "2026-12-02T17:27:55.474Z" },
 ]
 
 [[package]]
 name = "crewai-cli"
-version = "1.15.47"
+version = "1.15.48"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -525,14 +525,14 @@ dependencies = [
     { name = "tomli-w" },
     { name = "uv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2d/2c/fb898f7dc7206ea15d7f5f70700053d894079b4e369651bb1f70c0602d78/crewai_cli-1.15.47.tar.gz", hash = "sha256:0851e7c84e0992f304fe67f018ef1a1b00b37bcd99e1fd264c22f8cbfa3d87a3", size = 498252, upload-time = "2026-11-30T13:43:46.554Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6d/ae/3b34c4356e6180742a162ea02d28d90bbaf74f1a24abeb7073bfa5de043e/crewai_cli-1.15.48.tar.gz", hash = "sha256:78b0113e9c8ea1c9f513e80f9ea6b390146f67f9c2eb34593a3e2716f8a545a8", size = 498252, upload-time = "2026-12-02T17:28:02.304Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/25/7b/3ba9001f58415a0eeb288bcc40991c7d1f6dd05536221077ed0bf7a6f6e3/crewai_cli-1.15.47-py3-none-any.whl", hash = "sha256:72a286079d1f8ce645770f4904322f2f0e3ab13965c145d41c6029f437b15c86", size = 304360, upload-time = "2026-11-30T13:43:45.015Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/7b/ca6e529e95c07ae111a19bdb4d9e1ab34281e7d0cf724aeea7392f094148/crewai_cli-1.15.48-py3-none-any.whl", hash = "sha256:db332c9ff0c069366533efc167faa953468515098bdfce44d2ded51a5854494b", size = 304361, upload-time = "2026-12-02T17:28:00.442Z" },
 ]
 
 [[package]]
 name = "crewai-core"
-version = "1.15.47"
+version = "1.15.48"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -548,9 +548,9 @@ dependencies = [
     { name = "rich" },
     { name = "tomli" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d8/01/fb7c0a137b73cdd2daef6c23456ae9057893c7e022b962b313a926775c3c/crewai_core-1.15.47.tar.gz", hash = "sha256:ad6df8df85b7936708733278075b3abe7cc1bcdec8d974d2d6310cae6e4b1ffd", size = 1325672, upload-time = "2026-11-30T13:43:49.505Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/10/c9/3fc0a1727ed215ce59697d01ed65931645e7a61e89d17e8fa9322feed375/crewai_core-1.15.48.tar.gz", hash = "sha256:4ef26a8a6f1ce50bc4a0bbc006b7a79ed7131c41d9c0d37dfa6e20f589e63bb9", size = 1325667, upload-time = "2026-12-02T17:28:05.721Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/6e/7ad19ffb5040ba241abc04c0a865c691a7efd8c07a7ce7392d2362632c21/crewai_core-1.15.47-py3-none-any.whl", hash = "sha256:cf3fa4ad69160985056e4af10d8ee5d06f75e1d351ed39d1c74fc0f861451fbf", size = 1324066, upload-time = "2026-11-30T13:43:47.828Z" },
+    { url = "https://files.pythonhosted.org/packages/83/35/2ca6d5125f244038a555f62d42e73b503d48b748be9d920bf9c4bd14b4d6/crewai_core-1.15.48-py3-none-any.whl", hash = "sha256:008ba0c258a5d27357f5e7a94171b982a49ecf9421f3ae1bfb3eb5d5a7e4d40b", size = 1324067, upload-time = "2026-12-02T17:28:03.774Z" },
 ]
 
 [[package]]
@@ -2940,7 +2940,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "crewai", specifier = "==1.15.47" },
+    { name = "crewai", specifier = "==1.15.48" },
     { name = "google-search-results", specifier = "==2.4.2" },
     { name = "langchain", specifier = "==1.5.2" },
     { name = "langchain-community", specifier = "==0.4.2" },

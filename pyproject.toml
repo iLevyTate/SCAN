@@ -28,7 +28,7 @@ classifiers = [
 ]
 
 dependencies = [
-  "crewai==1.15.47",
+  "crewai==1.15.48",
   "google-search-results==2.4.2",
   "langchain==1.5.2",
   "langchain-community==0.4.2",

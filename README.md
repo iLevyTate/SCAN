@@ -9,6 +9,9 @@ cortex function to help you think through a decision. Five agents, each standing
 PFC region, analyse your topic from a different angle; a sixth step integrates them into a single
 recommendation.
 
+[Current source on GitHub](https://github.com/iLevyTate/SCAN/tree/main) ·
+[Corrections in version 1.0.0](CHANGELOG.md#100---2026-08-06)
+
 Requires **Python 3.11–3.13** and an OpenAI API key.
 
 ## Table of Contents
@@ -62,7 +65,7 @@ They run in that order, and the report leads with the DLPFC recommendation.
 ```bash
 git clone https://github.com/iLevyTate/SCAN.git
 cd SCAN
-uv sync --frozen
+uv sync --locked
 echo "OPENAI_API_KEY=your_key_here" > .env
 uv run run-scan
 ```
@@ -183,7 +186,8 @@ fall out of step.
 - **Pydantic / pydantic-settings** — configuration and validation
 
 Dependencies are pinned exactly. This is a citable research artefact, so reproducibility is worth
-more here than staying current.
+more here than staying current. See the [dependency maintenance notes](docs/dependency-maintenance.md)
+for compatibility limits and the ChromaDB advisory history.
 
 ## Contributing
 
@@ -217,5 +221,3 @@ MIT — see [LICENSE](LICENSE).
 - **LangChain**, for the tool integrations
 - **OpenAI**, for the language models
 - Everyone who has contributed to SCAN
-
-Python 3.10 is no longer supported: patched Pillow 13 and filelock 4.2.1+ require Python 3.11. Install a supported interpreter before upgrading. ChromaDB remains a transitive CrewAI dependency with unpatched server advisories; SCAN does not run a Chroma server and keeps Crew memory disabled. Do not expose a Chroma HTTP server from this environment.

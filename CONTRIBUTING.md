@@ -15,7 +15,8 @@ uv run pre-commit install
 `uv sync --locked` installs exactly what `uv.lock` specifies and fails if the lockfile has drifted
 from `pyproject.toml`. Use it rather than `--frozen`, which skips that check.
 
-You need Python 3.10–3.12. The upper bound comes from the pinned dependency stack, not from SCAN.
+Use Python 3.11, 3.12 or 3.13. These are the versions supported by
+[`pyproject.toml`](pyproject.toml) and tested in CI.
 
 ## Before you push
 

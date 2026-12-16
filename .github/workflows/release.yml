@@ -29,14 +29,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
           # Full history so the tag lands on a real commit, not a shallow stub.
           fetch-depth: 0
 
-      - name: Check the tag does not already exist
+      - name: Validate the release tag
         run: |
-          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+          if [[ ! "$TAG" =~ ^v?[0-9][0-9A-Za-z.+_-]*$ ]] || ! git check-ref-format "refs/tags/$TAG"; then
+            echo "::error::Expected a version tag such as v1.0.0."
+            exit 1
+          fi
+          if git show-ref --verify --quiet "refs/tags/$TAG"; then
             echo "::error::Tag $TAG already exists."
             exit 1
           fi
@@ -61,7 +66,7 @@ jobs:
           version="${version#v}"
           # The section runs from its own heading to the next version heading.
           awk -v v="$version" '
-            $0 ~ "^## \\[" v "\\]" { found = 1; next }
+            index($0, "## [" v "]") == 1 { found = 1; next }
             found && /^## \[/ { exit }
             found { print }
           ' CHANGELOG.md > release-notes.md

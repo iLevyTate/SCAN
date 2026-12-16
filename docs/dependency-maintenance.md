@@ -15,8 +15,8 @@ The `mypy*` group pattern includes `mypy[faster-cache]` in development updates.
 ## ChromaDB advisory history
 
 [Issue #128](https://github.com/iLevyTate/SCAN/issues/128) closed on 9 December 2026.
-CrewAI 1.15.51 lists ChromaDB as an optional extra. SCAN uses the base package, so the
-lockfile contains no ChromaDB package. [Crew memory is disabled](../scan/main.py).
+CrewAI 1.15.51 and 1.15.52 list ChromaDB as an optional extra. SCAN uses the base
+package, so the lockfile contains no ChromaDB package. [Crew memory is disabled](../scan/main.py).
 Recheck the dependency tree and advisories before enabling that extra.
 
 The October 2026 update to CrewAI 1.15.30 allowed MCP 1.30.0 and uv 0.13.5, along

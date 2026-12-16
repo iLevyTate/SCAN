@@ -83,4 +83,4 @@ tasks. In `1.0.0-alpha` they did not.
 Unchanged. crewai remains pinned at 0.76.9 and `uv.lock` is untouched, so this release is
 directly comparable with the archived `1.0.0-alpha`.
 
-[1.0.0]: https://github.com/iLevyTate/SCAN/releases/tag/v1.0.0
+[1.0.0]: https://github.com/iLevyTate/SCAN/commit/bf01332a6b35671e880b50c13bce30f930d47f46

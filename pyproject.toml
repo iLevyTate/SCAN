@@ -28,15 +28,15 @@ classifiers = [
 ]
 
 dependencies = [
-  "crewai==1.15.52",
+  "crewai==1.15.54",
   "google-search-results==2.4.2",
   "langchain==1.7.0",
   "langchain-community==0.4.2",
-  "langchain-openai==1.8.10",
+  "langchain-openai==1.8.11",
   "openai==2.54.0",
-  "pydantic==2.12.5",
+  "pydantic==2.14.4",
   "pydantic-settings==2.16.4",
-  "rich==14.3.4",
+  "rich==15.0.0",
 ]
 
 # Keep [project.urls] and every other sub-table below all bare [project] keys: a key placed
@@ -53,7 +53,7 @@ dev = [
   "pre-commit==4.7.0",
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "ruff==0.17.7",
+  "ruff==0.17.8",
 ]
 
 [project.scripts]

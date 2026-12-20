@@ -9,16 +9,10 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
-    # CrewAI 1.15.30 requires openai<3 and pydantic<2.13; its instructor
-    # dependency requires rich<15. Revisit these bounds with CrewAI upgrades.
-    # Compatible patch/security updates remain eligible.
+    # CrewAI 1.15.54 still requires openai<3. Recheck this when upgrading CrewAI.
     ignore:
       - dependency-name: "openai"
         versions: [">=3.0.0"]
-      - dependency-name: "pydantic"
-        versions: [">=2.13.0"]
-      - dependency-name: "rich"
-        versions: [">=15.0.0"]
     groups:
       dev-dependencies:
         patterns: ["mypy*", "pre-commit", "pytest", "pytest-cov", "ruff"]

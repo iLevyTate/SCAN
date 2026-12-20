@@ -6,16 +6,20 @@ and [`uv.lock`](../uv.lock) records the full dependency tree. Install it with
 
 ## Compatibility bounds
 
-CrewAI still requires OpenAI <3 and Pydantic <2.13. Its instructor dependency
-requires Rich <15. Dependabot excludes only those incompatible version ranges;
-updates within the supported ranges remain enabled. Reevaluate and remove each
-exclusion when upgrading CrewAI or instructor to a version that supports it.
+CrewAI 1.15.54 requires `openai<3`. Keep this Dependabot exclusion until
+CrewAI supports OpenAI 3.
+
+CrewAI now accepts `pydantic>=2.11.9,<3` and makes Instructor optional.
+SCAN installs the base CrewAI package, so Instructor no longer limits Rich
+to versions below 15. The settings and console tests cover validation and
+terminal output when these packages change.
+
 The `mypy*` group pattern includes `mypy[faster-cache]` in development updates.
 
 ## ChromaDB advisory history
 
 [Issue #128](https://github.com/iLevyTate/SCAN/issues/128) closed on 9 December 2026.
-CrewAI 1.15.51 and 1.15.52 list ChromaDB as an optional extra. SCAN uses the base
+CrewAI 1.15.54 lists ChromaDB as an optional extra. SCAN uses the base
 package, so the lockfile contains no ChromaDB package. [Crew memory is disabled](../scan/main.py).
 Recheck the dependency tree and advisories before enabling that extra.
 

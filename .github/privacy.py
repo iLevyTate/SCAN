@@ -14,7 +14,7 @@ EMAIL = re.compile(
     re.I,
 )
 PHONE = re.compile(rb"(?<![\d.])(?:\+?1[ .-]?)?\(?[2-9]\d{2}\)?[ .-][2-9]\d{2}[ .-]\d{4}(?!\d)")
-HOME = re.compile(rb"(?:[A-Z]:[\\/]|/)(?:Users|home)[\\/]([a-z0-9_.-]+)[\\/]", re.I)
+HOME = re.compile(rb"(?<![a-z0-9_.-])(?:[A-Z]:[\\/]|/)(?:Users|home)[\\/]+([a-z0-9_.-]+)[\\/]", re.I)
 FILES = re.compile(
     rb"(?:^|/)(?:application_profile\.json|job_search_tracker\.csv|split-identifiers\.txt|"
     rb"seen_jobs\.json|(?:resume|cv|passport|tax.return|bank.statement|cover.letter)[-_ ].*\.(?:pdf|docx))$", re.I
@@ -25,8 +25,12 @@ issues = set()
 def check(line, location):
     if EMAIL.search(line):
         issues.add((location, "personal email"))
-    if any(b"555" not in re.sub(rb"\D", b"", m[0])[-7:-4] for m in PHONE.finditer(line)):
+    if any(b"555" != re.sub(rb"\D", b"", m[0])[-7:-4] for m in PHONE.finditer(line)):
         issues.add((location, "phone number"))
+    if re.search(rb"\b\d{3}-\d{2}-\d{4}\b", line):
+        issues.add((location, "government identifier"))
+    if re.search(rb"\b\d{1,6} [a-z][a-z .]{1,40} (?:street|road|avenue|lane|drive), [a-z .]+, [a-z]{2} \d{5}\b", line, re.I):
+        issues.add((location, "postal address"))
     for match in HOME.finditer(line):
         if match[1].lower() not in (b"user", b"username", b"runner", b"example", b"test", b"alice", b"bob", b"root"):
             issues.add((location, "personal home directory"))
@@ -43,7 +47,7 @@ def inspect(commit, parent):
             issues.add((label, "private document filename"))
         check(path, label)
     for line in git(*opts, "-p", "-U0", *args).splitlines():
-        if line.startswith(b"+") and not line.startswith(b"+++ "):
+        if line.startswith(b"+"):
             check(line[1:], label)
 
 
@@ -52,6 +56,15 @@ def main():
     base = os.environ.get("BASE", "")
     if base and base.strip("0"):
         commits = git("rev-list", base + ".." + tip).decode().splitlines()
+    elif base and not base.strip("0"):
+        # A new branch may publish several commits at once.
+        default = os.environ.get("DEFAULT_BRANCH")
+        if default:
+            commits = git("rev-list", "refs/remotes/origin/" + default + ".." + tip).decode().splitlines()
+        else:
+            commits = []
+        if not commits:
+            commits = [git("rev-parse", tip).decode().strip()]
     else:
         commits = [git("rev-parse", tip).decode().strip()]
     for commit in commits:

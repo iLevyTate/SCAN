@@ -20,6 +20,7 @@ jobs:
           persist-credentials: false
       - name: Review files and outgoing commits without printing personal values
         env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           BASE: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.event.before }}
           TIP: ${{ github.event.pull_request.head.sha || github.event.merge_group.head_sha || github.sha }}
         run: |

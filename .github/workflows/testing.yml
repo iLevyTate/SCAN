@@ -26,6 +26,21 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Review files and outgoing commits without printing personal values
+        shell: bash
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.event.before }}
+          TIP: ${{ github.event.pull_request.head.sha || github.event.merge_group.head_sha || github.sha }}
+        run: |
+          set -eu
+          checker=.github/privacy.py
+          if [ -n "$BASE" ] && git cat-file -e "$BASE:$checker" 2>/dev/null; then
+            git show "$BASE:$checker" > "$RUNNER_TEMP/privacy.py"
+            checker="$RUNNER_TEMP/privacy.py"
+          fi
+          python3 -I "$checker"
       - name: Install uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:

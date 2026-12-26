@@ -17,6 +17,8 @@ repository-code: "https://github.com/iLevyTate/SCAN"
 license: MIT
 version: 1.0.0
 date-released: 2026-08-06
+# Concept DOI. The only version deposited under it is 1.0.0-alpha (10.5281/zenodo.14052885).
+# Version 1.0.0 is in this repository only, so cite the commit you used.
 doi: 10.5281/zenodo.14052884
 keywords:
   - multi-agent systems

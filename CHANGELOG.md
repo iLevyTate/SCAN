@@ -4,9 +4,9 @@ All notable changes to SCAN are recorded here. This project follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-Each released version is archived on Zenodo under the concept DOI
-[10.5281/zenodo.14052884](https://doi.org/10.5281/zenodo.14052884), which always resolves to the
-most recent release.
+Zenodo holds one version, `1.0.0-alpha`, under the concept DOI
+[10.5281/zenodo.14052884](https://doi.org/10.5281/zenodo.14052884). Version 1.0.0 wasn't released
+on GitHub or deposited on Zenodo; its code is in this repository.
 
 ## [1.0.0] - 2026-08-06
 

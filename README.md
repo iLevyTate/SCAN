@@ -11,7 +11,7 @@
 
 **Authors:** Ben Kennedy (iLevyTate), ORCID [0009-0009-1337-0709](https://orcid.org/0009-0009-1337-0709), and Paul Sanders
 
-**Zenodo:** [10.5281/zenodo.14052884](https://doi.org/10.5281/zenodo.14052884). The deposited version is 1.0.0-alpha; the code here is newer.
+**Zenodo:** [10.5281/zenodo.14052884](https://doi.org/10.5281/zenodo.14052884). This DOI always leads to the newest version on Zenodo.
 
 **Related published chapters:**
 
@@ -25,7 +25,7 @@ PFC region, analyse your topic from a different angle; a sixth step integrates t
 recommendation.
 
 [Current source on GitHub](https://github.com/iLevyTate/SCAN/tree/main) ·
-[Corrections in version 1.0.0](CHANGELOG.md#100---2026-08-06)
+[Corrections in version 1.0.0](CHANGELOG.md#100---2026-12-26)
 
 Requires **Python 3.11–3.13** and an OpenAI API key.
 
@@ -214,15 +214,13 @@ discuss it. See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow,
 
 If you use SCAN in published work, please cite the version you used:
 
-- **1.0.0-alpha** is the version on Zenodo, and the DOI badge above leads to it. Cite
-  [10.5281/zenodo.14052885](https://doi.org/10.5281/zenodo.14052885).
-- **1.0.0** is the code in this repository. It wasn't released on GitHub or deposited on Zenodo,
-  so cite this repository and the commit you used.
+- **1.0.0** is the first stable release and the code in this repository. The DOI badge above covers
+  every version and leads to the newest one on Zenodo, whose page lists each version's own DOI.
+- **1.0.0-alpha** is [10.5281/zenodo.14052885](https://doi.org/10.5281/zenodo.14052885).
 
-The SCAN paper cites `1.0.0-alpha`. Note that the five agents
-did not execute their own tasks in that version — see the
-[changelog](CHANGELOG.md#100---2026-08-06). Work reproducing the paper's architecture should use
-1.0.0.
+The SCAN paper cites `1.0.0-alpha`. Note that the five agents did not execute their own tasks in
+that version — see the [changelog](CHANGELOG.md#100---2026-12-26). Work reproducing the paper's
+architecture should use 1.0.0.
 
 ## Changelog
 

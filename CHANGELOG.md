@@ -4,11 +4,11 @@ All notable changes to SCAN are recorded here. This project follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-Each released version is archived on Zenodo under the concept DOI
-[10.5281/zenodo.14052884](https://doi.org/10.5281/zenodo.14052884), which always resolves to the
-most recent release.
+SCAN's versions on Zenodo share the concept DOI
+[10.5281/zenodo.14052884](https://doi.org/10.5281/zenodo.14052884), which always leads to the
+newest one there.
 
-## [1.0.0] - 2026-08-06
+## [1.0.0] - 2026-12-26
 
 First stable release. Supersedes `1.0.0-alpha`, the version archived as
 [10.5281/zenodo.14052885](https://doi.org/10.5281/zenodo.14052885) and cited by the SCAN paper.
@@ -57,6 +57,8 @@ tasks. In `1.0.0-alpha` they did not.
   codes, and translation of provider errors into actionable messages.
 - `scan/roles.py`, a single source of truth defining each region's persona, task, output contract
   and dependencies.
+- A [project homepage](https://ilevytate.github.io/SCAN/), replacing a GitHub Pages workflow that
+  published the repository root as a site with no `index.html`.
 - `CONTRIBUTING.md`, `SECURITY.md`, `CITATION.cff`, and `py.typed`.
 
 ### Changed
@@ -68,19 +70,20 @@ tasks. In `1.0.0-alpha` they did not.
   peer section below the others.
 - Default model changed from `gpt-4` to `gpt-4o`; crewai's function-calling capability check
   returns false for `gpt-4`, which disables its structured-output paths.
-- Tests 26 → 195; coverage 84% → 98%, with branch coverage and a 95% floor enforced in CI.
+- Tests 26 → 196; coverage 84% → 97%, with branch coverage and a 95% floor enforced in CI.
 - `mypy` raised to `strict`.
+- Python 3.11, 3.12 and 3.13 are supported.
 
 ### Removed
 
 - `MANAGER_MODEL`, which only configured the manager agent that `Process.sequential` no longer
   creates. Unknown keys in `.env` are now ignored, so existing files keep working.
-- The GitHub Pages deployment workflow, which published the repository root as a site with no
-  `index.html`.
 
 ### Dependencies
 
-Unchanged. crewai remains pinned at 0.76.9 and `uv.lock` is untouched, so this release is
-directly comparable with the archived `1.0.0-alpha`.
+Every dependency is pinned exactly, and `uv.lock` records the full tree. crewai is 1.15.54,
+langchain is 1.7.0 and openai is 2.54.0. These are major upgrades from `1.0.0-alpha`, so results
+from the two versions aren't directly comparable. See the
+[dependency maintenance notes](https://github.com/iLevyTate/SCAN/blob/1.0.0/docs/dependency-maintenance.md).
 
-[1.0.0]: https://github.com/iLevyTate/SCAN/commit/bf01332a6b35671e880b50c13bce30f930d47f46
+[1.0.0]: https://github.com/iLevyTate/SCAN/releases/tag/1.0.0

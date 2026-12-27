@@ -4,13 +4,28 @@
 
 ![SCANGITHUBLOGO](https://github.com/user-attachments/assets/eca90256-2974-44e3-b7b3-e44798d2b482)
 
+> **This repository is archived.** It was archived in December 2026 and is read-only: no
+> further updates are planned, and new issues and pull requests can't be opened.
+> The code and docs stay available under the MIT License.
+> Dependencies no longer get security updates here, so check them before you run the code.
+
+**Authors:** Ben Kennedy (iLevyTate), ORCID [0009-0009-1337-0709](https://orcid.org/0009-0009-1337-0709), and Paul Sanders
+
+**Zenodo:** [10.5281/zenodo.14052884](https://doi.org/10.5281/zenodo.14052884). This DOI always leads to the newest version on Zenodo.
+
+**Related published chapters:**
+
+- [Synthetic Cognitive Augmentation Network](https://doi.org/10.1007/978-3-032-08977-9_13)
+  (Kennedy, Mohammad and Wyandt; Springer, SEET 2025). Springer has published a
+  [correction](https://doi.org/10.1007/978-3-032-08977-9_49), so read the two together.
+
 SCAN (Synthetic Cognitive Augmentation Network) is a multi-agent system that models prefrontal
 cortex function to help you think through a decision. Five agents, each standing for a different
 PFC region, analyse your topic from a different angle; a sixth step integrates them into a single
 recommendation.
 
 [Current source on GitHub](https://github.com/iLevyTate/SCAN/tree/main) ·
-[Corrections in version 1.0.0](CHANGELOG.md#100---2026-08-06)
+[Corrections in version 1.0.0](CHANGELOG.md#100---2026-12-26)
 
 Requires **Python 3.11–3.13** and an OpenAI API key.
 
@@ -197,15 +212,15 @@ discuss it. See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow,
 
 ## Citation
 
-If you use SCAN in published work, please cite it via the DOI badge above or the metadata in
-[CITATION.cff](CITATION.cff). The badge resolves to the most recent release; each release also
-has its own version DOI if you need to cite a specific one.
+If you use SCAN in published work, please cite the version you used:
 
-The SCAN paper cites `1.0.0-alpha`
-([10.5281/zenodo.14052885](https://doi.org/10.5281/zenodo.14052885)). Note that the five agents
-did not execute their own tasks in that version — see the
-[changelog](CHANGELOG.md#100---2026-08-06). Work reproducing the paper's architecture should use
-1.0.0 or later.
+- **1.0.0** is the first stable release and the code in this repository. The DOI badge above covers
+  every version and leads to the newest one on Zenodo, whose page lists each version's own DOI.
+- **1.0.0-alpha** is [10.5281/zenodo.14052885](https://doi.org/10.5281/zenodo.14052885).
+
+The SCAN paper cites `1.0.0-alpha`. Note that the five agents did not execute their own tasks in
+that version — see the [changelog](CHANGELOG.md#100---2026-12-26). Work reproducing the paper's
+architecture should use 1.0.0.
 
 ## Changelog
 

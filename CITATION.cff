@@ -3,8 +3,11 @@ title: "SCAN: Synthetic Cognitive Augmentation Network"
 message: "If you use this software, please cite it using the metadata from this file."
 type: software
 authors:
-  # Matches the Zenodo record (10.5281/zenodo.14052885) and the paper's citation of it.
-  - alias: iLevyTate
+  # The 1.0.0-alpha record (10.5281/zenodo.14052885) lists the first author as iLevyTate.
+  - family-names: Kennedy
+    given-names: Ben
+    alias: iLevyTate
+    orcid: "https://orcid.org/0009-0009-1337-0709"
     website: "https://github.com/iLevyTate"
   - family-names: Sanders
     given-names: Paul
@@ -16,7 +19,8 @@ abstract: >-
 repository-code: "https://github.com/iLevyTate/SCAN"
 license: MIT
 version: 1.0.0
-date-released: 2026-08-06
+date-released: 2026-12-26
+# Concept DOI: covers every version and leads to the newest one on Zenodo.
 doi: 10.5281/zenodo.14052884
 keywords:
   - multi-agent systems
